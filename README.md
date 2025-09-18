@@ -22,11 +22,15 @@ Step 3: Create the Project Structure
 Create a project directory for your project and a Python file to hold your code. You will also need a virtual environment to manage dependencies.
 Install the necessary libraries, such as Flask for the web server and requests to make API calls to Ollama. In new Terminal Run:
 
+*********************
+
 mkdir ollama_LLM_app
 cd ollama_LLM_app
 python3.13 -m venv venv
 source venv/Scripts/activate
 pip install Flask requests
+
+**************************
 
 Step 4: Write the Python Application
 
@@ -41,13 +45,18 @@ Step 5: Download the Model
 Before running your app.py and the python sript use a model like qwen:0.5b, you must download it to your local Ollama installation (local machine).
 In new terminal run:
 
+************
 ollama run qwen:0.5b
+ollama list
+************
 
 Step 6: Run the Application
 Execute the Python script to start the web server:
 
+*********
 source venv/Scripts/activate
 python app.py
+********
 
 The application will now be running on port 5000 of your server. You can access it in a web browser to interact with your AI chat application 
 by navigating to http://<IP_ADDRESS>:5000, where <IP_ADDRESS> is the public IP address of your ollama-server. in our case it is localhost.
